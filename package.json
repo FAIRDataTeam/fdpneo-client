@@ -40,7 +40,7 @@
   },
   "overrides": {
     "js-yaml": "^4.2.0",
-    "dompurify": "^3.4.17"
+    "dompurify": "^3.5.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0",
