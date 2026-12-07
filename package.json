@@ -1,7 +1,7 @@
 {
   "name": "fdp-client",
   "private": true,
-  "version": "0.9.3",
+  "version": "0.9.4",
   "description": "Reference web client for FAIR Data Point v2 — Vue 3 + TypeScript SPA.",
   "type": "module",
   "license": "MIT",
@@ -40,7 +40,7 @@
   },
   "overrides": {
     "js-yaml": "^4.2.0",
-    "dompurify": "^3.4.17"
+    "dompurify": "^3.5.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0",
