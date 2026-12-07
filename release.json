@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "component": "client",
-  "version": "0.9.3",
+  "version": "0.9.4",
   "min_upgrade_from": "0.1.0",
   "manual_steps": false,
-  "security": false,
+  "security": true,
   "requires": {
     "server": ">=0.20.0"
   },
-  "upgrade_notes": "https://github.com/FAIRDataTeam/fdpneo-client/blob/v0.9.3/CHANGELOG.md#093--2026-10-30"
+  "upgrade_notes": "https://github.com/FAIRDataTeam/fdpneo-client/blob/v0.9.4/CHANGELOG.md#094--2026-12-08"
 }

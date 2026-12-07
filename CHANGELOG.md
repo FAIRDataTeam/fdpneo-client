@@ -10,6 +10,18 @@ pages carry the fuller notes.
 
 ## [Unreleased]
 
+## [0.9.4] — 2026-12-08
+
+### Security
+
+- **Dependencies patched against this week's npm advisories.** vue-i18n
+  and its `@intlify` packages rise to 11.4.26 (GHSA-786j-gfwp-vhm5,
+  GHSA-9qc3-h48f-7h96: HTML sanitiser bypasses). DOMPurify, which the
+  Monaco editor brings in, rises to 3.5.1 through the existing override
+  (GHSA-qm7q-q8h9-jg8q, GHSA-hrxw-jjj6-2g2j: `SAFE_FOR_TEMPLATES`
+  bypasses). The development-only cross-spawn rises to 7.1.2
+  (GHSA-ghv9-86vm-4v8m and two more; Windows only). No behaviour changes.
+
 ## [0.9.3] — 2026-10-30
 
 ### Fixed
